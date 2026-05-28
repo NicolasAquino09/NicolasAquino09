@@ -4,6 +4,11 @@
 💻 Focado em Python e tecnologia  
 🚀 Buscando evoluir na área de programação
 
+## ✝️ Versículo
+
+> "Seja forte e corajoso. Não tenha medo, nem desanime."
+> — Josué 1:9
+
 ---
 
 ## 🚀 O que aprendi:
